@@ -1,7 +1,7 @@
 # Sistema-Inteligente-de-Movilidad-y-Atenci-n-de-Emergencias-Urbanas-
 Proyecto integrador de la materia de Estructuras de Datos Avanzadas. Universidad Autónoma de Aguascalientes.
 
-# Descripción del proyecto
+## Descripción del proyecto
 Este proyecto es un programa de consola, escrito en C++, que representa una ciudad ficticia como un grafo (18 ubicaciones unidas por 32 calles) y ayuda a decidir cómo responder a las emergencias que ocurren en ella. A partir de los datos de la ciudad, el programa puede decir qué lugares se alcanzan desde cada estación de emergencia, calcular la ruta más rápida o más corta hacia un incidente, detectar qué sectores quedan incomunicados por las calles de un solo sentido, proponer la red de conexiones de menor costo y repartir las brigadas y ambulancias disponibles entre los incidentes.
 Para eso se implementaron diez algoritmos de grafos: BFS y DFS para los recorridos, Dijkstra y Floyd-Warshall para las rutas, Kosaraju para las calles de un solo sentido, Kruskal y Prim para la red de menor costo, la verificación de grafos bipartitos y el pareo máximo de Kuhn para asignar brigadas, y el algoritmo húngaro para asignar ambulancias. La opción de atención integral del menú los encadena para resolver una emergencia completa, desde revisar la conectividad hasta elegir ambulancia y hospital.
 La ciudad es simulada. Sus datos (ubicaciones, calles con distancia, tiempo y costo, ambulancias, brigadas e incidentes) están en el archivo data/ciudad.txt, y se pueden cambiar editando ese archivo o desde la opción "Modificar datos" del propio programa.
@@ -13,7 +13,7 @@ data/ciudad.txt     Datos de la ciudad
 docs/               Documentación del proyecto
 README.md           Este archivo
 
-# Requisitos de instalación
+## Requisitos de instalación
 Solo se necesita un compilador de C++ que soporte el estándar C++17. El proyecto se probó con g++ (GCC 13) y no usa librerías externas, únicamente la biblioteca estándar.
 
 **Windows.** Se puede instalar g++ con MSYS2. Se descarga el instalador de https://www.msys2.org, se abre la terminal "MSYS2 UCRT64" y se ejecuta: pacman -S mingw-w64-ucrt-x86_64-gcc
@@ -23,7 +23,7 @@ Después hay que agregar la carpeta C:\msys64\ucrt64\bin al PATH de Windows. Si 
 
 **macOS.** Se instalan las herramientas de línea de comandos con xcode-select --install.
 
-# Instrucciones de ejecución
+## Instrucciones de ejecución
 Todos los comandos se ejecutan desde la carpeta raíz del proyecto, la que contiene las carpetas src, tests y data. El programa busca los datos en data/ciudad.txt a partir de esa carpeta; si no los encuentra, lo avisa y se cierra.
 
 Para compilar y ejecutar el programa: g++ -std=c++17 -o emergencias src/main.cpp
@@ -34,11 +34,11 @@ Para compilar y correr las pruebas automáticas: g++ -std=c++17 -o pruebas tests
 
 Se ejecutan con .\pruebas.exe en Windows o ./pruebas en Linux y macOS. Si todo está bien, la última línea que imprimen es Pruebas: 49 | Correctas: 49 | Fallidas: 0.
 
-# Ejemplos de uso
+## Ejemplos de uso
 Al iniciar, el programa carga los datos y muestra el menú principal. Las ubicaciones se eligen por su número (de 0 a 17), y la opción 1 las muestra todas junto con las calles, ambulancias, brigadas e incidentes.
 
 Datos cargados desde data/ciudad.txt.
-
+```
 ===============================================
  SISTEMA INTELIGENTE DE ATENCION DE EMERGENCIAS
 ===============================================
@@ -52,6 +52,7 @@ Datos cargados desde data/ciudad.txt.
 8. Modificar datos
 0. Salir
 Seleccione una opcion:
+```
 
 **Ruta más rápida entre dos lugares.** Se elige la opción 4 y luego la 1 (Dijkstra). Con origen 3 (Estación Norte), destino 6 (Zona Centro) y el criterio de menor tiempo, el resultado es:
 
@@ -87,7 +88,7 @@ Para volver a los datos originales se usa la opción 8 y luego la 4, que recarga
 
 **Atención integral.** La opción 7 ejecuta en un solo paso todo el flujo: revisa la conectividad, detecta los sectores con acceso restringido, busca la estación más cercana a cada incidente, asigna brigadas con Kuhn, asigna ambulancias con el algoritmo húngaro, elige el hospital destino de cada traslado con Floyd-Warshall, calcula la red de menor costo con Kruskal y Prim, y termina con un resumen y recomendaciones.
 
-# Integrantes y tecnologías utilizadas
+## Integrantes y tecnologías utilizadas
 
 **Integrantes**
 
