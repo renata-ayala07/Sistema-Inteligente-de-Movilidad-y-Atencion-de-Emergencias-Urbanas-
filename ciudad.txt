@@ -1,0 +1,77 @@
+# Datos de la ciudad - Sistema de Movilidad y Atencion de Emergencias
+# U|id|nombre|tipo
+U|0|Hospital Central|Hospital
+U|1|Hospital Norte|Hospital
+U|2|Hospital Sur|Hospital
+U|3|Estacion Norte|Emergencias
+U|4|Estacion Centro|Emergencias
+U|5|Estacion Sur|Emergencias
+U|6|Zona Centro|Incidente
+U|7|Zona Norte|Incidente
+U|8|Zona Sur|Incidente
+U|9|Zona Oriente|Incidente
+U|10|Zona Poniente|Incidente
+U|11|Cruce Alameda|Interseccion
+U|12|Cruce Universidad|Interseccion
+U|13|Cruce Independencia|Interseccion
+U|14|Cruce Mercado|Interseccion
+U|15|Centro Logistico|Servicio
+U|16|Refugio Municipal|Servicio
+U|17|Clinica Oriente|Centro medico
+
+# C|origen|destino|km|minutos|costo(miles $)|D=doble sentido, U=un sentido
+C|0|11|2|5|120|D
+C|0|12|4|8|180|D
+C|0|13|3|7|150|D
+C|1|7|2|4|100|D
+C|1|12|5|10|200|D
+C|2|8|2|5|110|D
+C|2|14|4|8|160|D
+C|3|7|3|6|130|D
+C|3|11|4|8|170|D
+C|3|15|5|9|190|U
+C|4|6|2|4|100|D
+C|4|11|3|6|140|D
+C|4|12|2|5|120|D
+C|4|13|4|8|180|D
+C|5|8|3|6|140|D
+C|5|14|2|4|110|D
+C|5|16|5|9|200|U
+C|6|11|2|4|100|D
+C|6|13|3|6|130|D
+C|7|12|3|6|140|D
+C|7|15|4|7|160|D
+C|8|14|3|6|140|D
+C|8|16|4|8|180|D
+C|9|12|3|6|130|D
+C|9|13|2|5|110|D
+C|9|17|2|4|100|U
+C|10|11|3|6|140|D
+C|10|13|4|8|170|D
+C|10|15|3|6|150|U
+C|11|12|2|4|110|D
+C|12|13|3|6|140|D
+C|13|14|2|4|120|D
+
+# A|id|estacion|tipo|capacidad|especialidad
+A|A1|3|Basica|1|Primeros auxilios
+A|A2|3|Avanzada|2|Atencion critica
+A|A3|4|Basica|1|Primeros auxilios
+A|A4|4|Avanzada|2|Atencion critica
+A|A5|5|Basica|1|Primeros auxilios
+A|A6|5|Avanzada|2|Atencion critica
+
+# B|id|estacion|especialidad|personal
+B|B1|3|Bomberos|5
+B|B2|3|Rescate|4
+B|B3|4|Bomberos|6
+B|B4|4|Rescate|3
+B|B5|5|Bomberos|4
+B|B6|5|Atencion medica|5
+
+# I|id|ubicacion|tipo|prioridad|pacientes
+I|E1|6|Accidente vial|Alta|2
+I|E2|7|Incendio|Alta|0
+I|E3|8|Emergencia medica|Media|1
+I|E4|9|Accidente vial|Media|1
+I|E5|10|Incendio|Alta|0
