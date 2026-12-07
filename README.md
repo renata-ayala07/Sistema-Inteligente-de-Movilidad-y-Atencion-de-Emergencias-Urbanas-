@@ -1,4 +1,4 @@
-# Sistema-Inteligente-de-Movilidad-y-Atenci-n-de-Emergencias-Urbanas-
+# Sistema-Inteligente-de-Movilidad-y-Atención-de-Emergencias-Urbanas-
 Proyecto integrador de la materia de Estructuras de Datos Avanzadas. Universidad Autónoma de Aguascalientes.
 
 ## Descripción del proyecto
